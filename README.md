@@ -51,7 +51,7 @@ Sentiment Classifier/
 
 ```bash
 # clonar
-git clone <URL-del-repo>
+git clone https://github.com/JUANJO-MDG/Sentiment-Analysis.git
 cd "Sentiment Classifier"
 
 # crear y activar entorno (opcional pero recomendado)
@@ -220,7 +220,7 @@ Si quieres colaborar:
 ---
 
 ## 📜 Licencia
-Este proyecto incluye un archivo `LICENCE` (parece MIT). Revisa el fichero para confirmar los términos exactos.
+Este proyecto incluye un archivo `LICENCE`. Revisa el fichero para confirmar los términos exactos.
 
 ---
 
@@ -237,5 +237,5 @@ Usa el notebook en `classifier/sentiment.ipynb` como guía para limpiar datos, v
 ---
 
 ## 📬 Créditos
-- Autor del repo (tus archivos y notebook).
+- Autor del repo Juan José.
 - Librerías y frameworks de la comunidad (FastAPI, scikit-learn, Gradio, joblib, pytest).
