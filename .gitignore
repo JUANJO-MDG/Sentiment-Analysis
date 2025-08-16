@@ -1,0 +1,17 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+*.egg-info/
+.Python/
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de caché de Pytest
+.pytest_cache/
+.coverage
+htmlcov/
