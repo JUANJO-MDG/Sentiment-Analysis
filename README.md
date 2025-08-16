@@ -9,7 +9,7 @@
 Este repositorio contiene un **servicio de predicción de sentimiento** que expone una API REST (FastAPI) y una **interfaz gráfica simple con Gradio**.  
 El núcleo es un pipeline de procesamiento de texto + clasificador (serializado con `joblib`/`.pkl`) que recibe una cadena de texto y devuelve:
 
-- `sentiment`: etiqueta del sentimiento (`positive` / `negative`, según tu modelo).
+- `sentiment`: etiqueta del sentimiento (`positive` / `negative`).
 - `confidence`: probabilidad/confianza (float entre 0.0 y 1.0).
 
 Encontrarás además:
@@ -121,7 +121,7 @@ python Interface/gr_interface.py
 
 El notebook `classifier/sentiment.ipynb` contiene el pipeline de:
 1. Carga y limpieza de datos (EDA).
-2. Vectorizado (ej. `TfidfVectorizer` o `CountVectorizer`).
+2. Vectorizado (ej. `TfidfVectorizer`).
 3. Entrenamiento (p. ej. `LogisticRegression` / `SVC` / `RandomForest`).
 4. Evaluación (accuracy, confusion matrix, classification report).
 5. Serialización:
