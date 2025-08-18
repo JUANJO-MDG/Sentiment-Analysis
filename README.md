@@ -24,7 +24,7 @@ Encontrarás además:
 ## 📁 Estructura (resumida)
 ```
 Sentiment Classifier/
-├─ classifier/                 # Notebook de experimentación (entrenamiento, EDA)
+├─ classifier/                 # Notebook (entrenamiento, EDA)
 │  └─ sentiment.ipynb
 ├─ Interface/
 │  └─ gr_interface.py          # Interfaz Gradio para probar el modelo localmente
